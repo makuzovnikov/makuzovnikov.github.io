@@ -24,6 +24,7 @@ p {
 }
 p a {
 	font-weight: bold;
+        word-break: break-all;
 }
 p a:hover {
 	color : #294A7B;
