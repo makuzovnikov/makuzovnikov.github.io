@@ -1,8 +1,8 @@
-TABLE {
+table {
       border-collapse : collapse;
       width : 100%;
 }
-TABLE TD {
+table td {
          padding : 10px;
 }
 h1 {
