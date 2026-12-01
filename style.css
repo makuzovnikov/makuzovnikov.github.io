@@ -3,7 +3,7 @@ table {
       width : 100%;
 }
 table td {
-         padding : 10px;
+         padding : 0px;
 }
 h1 {
 	color : #000000;
@@ -34,6 +34,8 @@ p a:hover {
 	font-size : 24px;
 	font-family : Tahoma,Verdana,Arial;
 	font-weight: bold;
+        border-collapse: separate;
+        border-spacing: 20px;
 }
 .menu02 a {
 	color : #000000;
